@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "اِلا | دستیار گلدوزی",
+  "short_name": "اِلا",
+  "description": "دستیار فارسی و صمیمی تو برای یادگیری و برنامه‌ریزی گلدوزی دستی",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf8f3",
+  "theme_color": "#f8f3ed",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

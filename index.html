@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f8f3ed">
+    <meta name="description" content="اِلا، همراه فارسی و صمیمی تو برای طراحی و یادگیری گلدوزی دستی.">
+    <title>اِلا | دستیار گلدوزی تو</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="اِلا، صفحه اصلی">
+        <span class="brand-mark" aria-hidden="true">اِ</span>
+        <span>اِلا <small>یارِ نخ و نقش</small></span>
+      </a>
+      <button class="button button-small button-outline" id="install-button" type="button" hidden>نصب روی گوشی</button>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="sparkle">✦</span> دستیار شخصی گلدوزی تو</span>
+          <h1>ایده‌ات را به <span>نقشِ دوختنی</span> تبدیل کن</h1>
+          <p>طرح را بیاور، اِلا کنارت می‌نشیند تا نخ‌ها را انتخاب کنیم و قدم‌به‌قدم بدوزیم. بی‌عجله، با حوصله و کمی هم شوخی با گره‌های لجباز! 🪡</p>
+          <a class="button button-primary" href="#studio">شروع با الگوی نمونه <span aria-hidden="true">←</span></a>
+          <p class="hero-note">پیشرفتت روی همین دستگاه ذخیره می‌شود.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hoop">
+            <svg viewBox="0 0 280 280" role="img">
+              <circle cx="140" cy="140" r="119" fill="#fffaf4" stroke="#c99e6b" stroke-width="5"/>
+              <circle cx="140" cy="140" r="109" fill="none" stroke="#e6d3b9" stroke-width="2"/>
+              <path d="M140 211c-6-36-9-74 1-111m-1 47c-31-10-46-26-47-46 25 0 42 13 48 42m-1-17c9-29 25-42 47-43-1 23-17 40-48 51m-2-4c-27-1-45-12-53-31 23-7 41 2 56 28m-1-11c13-25 31-34 53-29-5 21-22 34-52 39" fill="none" stroke="#63866b" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+              <path d="M140 110c-21-13-25-35-9-46 9-6 18 0 19 12 7-13 18-16 26-8 13 14 2 35-25 44m-11 2c-28-6-42-24-32-37 8-10 20-5 27 7m19 1c17-22 37-23 41-8 3 12-10 23-32 28" fill="#e9a3a1" stroke="#a94d59" stroke-linejoin="round" stroke-width="3"/>
+              <circle cx="140" cy="105" r="12" fill="#d9a14b" stroke="#a57532" stroke-width="3"/>
+              <circle cx="84" cy="171" r="12" fill="#f7f0e7" stroke="#bc7b6e" stroke-width="2"/>
+              <circle cx="198" cy="157" r="12" fill="#f7f0e7" stroke="#bc7b6e" stroke-width="2"/>
+              <circle cx="145" cy="224" r="12" fill="#f7f0e7" stroke="#bc7b6e" stroke-width="2"/>
+              <text x="84" y="176" text-anchor="middle">۱</text>
+              <text x="198" y="162" text-anchor="middle">۲</text>
+              <text x="145" y="229" text-anchor="middle">۳</text>
+            </svg>
+          </div>
+          <span class="art-note note-one">هر گره، یه قصه‌ست</span>
+          <span class="art-note note-two">✿ طرح نمونه</span>
+        </div>
+      </section>
+
+      <section class="studio section-wrap" id="studio">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">میز کار اِلا</span>
+            <h2>با یک طرح شروع کنیم</h2>
+          </div>
+          <span class="save-status" id="save-status" role="status">پیشرفتت ذخیره می‌شود</span>
+        </div>
+
+        <div class="workspace">
+          <section class="card pattern-card" aria-labelledby="pattern-title">
+            <div class="card-heading">
+              <div>
+                <span class="step-label">۱ · الگو</span>
+                <h3 id="pattern-title">گلِ بهاری</h3>
+              </div>
+              <label class="button button-soft upload-button" for="pattern-upload">بارگذاری طرح</label>
+              <input id="pattern-upload" type="file" accept="image/*" hidden>
+            </div>
+            <div class="pattern-stage" id="pattern-stage">
+              <svg class="pattern-svg" id="sample-pattern" viewBox="0 0 360 360" role="img" aria-label="الگوی خطی شماره‌گذاری‌شده گل بهاری">
+                <rect width="360" height="360" rx="22" fill="#fffdf9"/>
+                <circle cx="180" cy="180" r="151" fill="none" stroke="#d8c5ad" stroke-width="2" stroke-dasharray="4 6"/>
+                <g fill="none" stroke="#292824" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M181 239c-1-45 2-87-1-127m0 89c-32-13-52-33-54-58 30 2 47 18 54 48m0-23c13-31 34-46 61-43-4 27-24 45-60 53" stroke-width="3"/>
+                  <path d="M177 119c-29-11-43-31-34-47 9-14 26-9 37 8 7-20 24-27 36-15 15 17 1 42-33 56m-5-6c-33-4-51-23-41-40m47 31c18-27 43-32 51-14 6 15-9 31-39 41" stroke-width="3"/>
+                  <path d="M183 121c-7 8-10 15-10 24m10-25c8 8 11 15 10 24" stroke-width="2"/>
+                  <path d="M133 187c-12 9-18 20-18 32m130-32c11 10 17 21 17 32" stroke-width="2"/>
+                </g>
+                <g fill="#fffdf9" stroke="#292824" stroke-width="2">
+                  <circle cx="118" cy="226" r="15"/><circle cx="261" cy="226" r="15"/><circle cx="181" cy="270" r="15"/>
+                </g>
+                <g fill="#292824" font-family="sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+                  <text x="118" y="232">۱</text><text x="261" y="232">۲</text><text x="181" y="276">۳</text>
+                </g>
+              </svg>
+              <div class="upload-hint" id="upload-hint">طرح خودت را بارگذاری کن تا اینجا ببینیش ✨</div>
+            </div>
+            <p class="fine-print">شماره‌های الگوی نمونه، بخش‌های برگ و ساقه را مشخص می‌کنند. در این نسخه تصویر فقط پیش‌نمایش می‌شود و شماره‌گذاری خودکار ندارد.</p>
+          </section>
+
+          <section class="card palette-card" aria-labelledby="palette-title">
+            <div class="card-heading">
+              <div>
+                <span class="step-label">۲ · انتخاب رنگ</span>
+                <h3 id="palette-title">پالت پیشنهادی DMC</h3>
+              </div>
+              <span class="palette-count">۵ رنگ</span>
+            </div>
+            <p class="muted">برای گلِ بهاری؛ روی پارچه‌ات امتحان کن، چون رنگ نور و پارچه را دوست دارد عوض شود!</p>
+            <div class="thread-list">
+              <div class="thread"><span class="thread-swatch" style="--thread:#b7354a"></span><span><b>قرمز گلبرگ</b><small>DMC 304</small></span><span class="thread-use">گره فرانسوی</span></div>
+              <div class="thread"><span class="thread-swatch" style="--thread:#f18d9b"></span><span><b>صورتی روشن</b><small>DMC 3705</small></span><span class="thread-use">سایه گلبرگ</span></div>
+              <div class="thread"><span class="thread-swatch" style="--thread:#4d8050"></span><span><b>سبز برگ</b><small>DMC 702</small></span><span class="thread-use">ساتن‌دوزی</span></div>
+              <div class="thread"><span class="thread-swatch" style="--thread:#a67c35"></span><span><b>طلاییِ مرکز</b><small>DMC 3820</small></span><span class="thread-use">گره فرانسوی</span></div>
+              <div class="thread"><span class="thread-swatch" style="--thread:#34312d"></span><span><b>خط دور</b><small>DMC 310</small></span><span class="thread-use">ساقه‌دوزی</span></div>
+            </div>
+            <div class="tip-box"><span aria-hidden="true">💡</span><p><b>نکته نخ:</b> برای شروع، ۲ لا نخ شش‌لا کافی است؛ جزئیات ریز را با یک لا بدوز تا تمیزتر بماند.</p></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="steps-section section-wrap" id="steps">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">آروم و مرحله‌به‌مرحله</span>
+            <h2>نقشه راه دوخت</h2>
+          </div>
+          <button class="button button-soft" id="listen-button" type="button">▶ گوش‌کردن به راهنما</button>
+        </div>
+        <div class="progress-card">
+          <div class="progress-copy"><span>پیشرفت دوخت</span><b id="progress-label">۰ از ۳ مرحله</b></div>
+          <div class="progress-track" role="progressbar" aria-label="پیشرفت دوخت" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0" id="progress-track"><span id="progress-fill"></span></div>
+          <div class="steps-list">
+            <label class="stitch-step">
+              <input type="checkbox" data-step="0">
+              <span class="checkmark" aria-hidden="true"></span>
+              <span class="step-number">۱</span>
+              <span class="step-content"><b>خط‌های راهنما را منتقل کن</b><small>با مداد محوشونده، طرح را روی پارچه بکش و جای شماره‌ها را علامت بزن.</small><em>پارچه در کارگاه: محکم و صاف، مثل هنرجوی شب امتحان! 😄</em></span>
+            </label>
+            <label class="stitch-step">
+              <input type="checkbox" data-step="1">
+              <span class="checkmark" aria-hidden="true"></span>
+              <span class="step-number">۲</span>
+              <span class="step-content"><b>ساقه و برگ‌ها را بدوز</b><small>با DMC 702 و ۲ لا نخ، برگ‌ها را ساتن‌دوزی کن؛ ساقه را با DMC 310 و ساقه‌دوزی پیش ببر.</small><em>جهت کوک‌ها را از رگبرگ به لبه برگ نگه دار تا بافت طبیعی شود.</em></span>
+            </label>
+            <label class="stitch-step">
+              <input type="checkbox" data-step="2">
+              <span class="checkmark" aria-hidden="true"></span>
+              <span class="step-number">۳</span>
+              <span class="step-content"><b>گلبرگ‌ها و مرکز گل را کامل کن</b><small>گلبرگ‌ها را با DMC 3705 و ساتن‌دوزی کوتاه پر کن؛ مرکز را با DMC 3820 و گره فرانسوی برجسته کن.</small><em>گره را با یک دور نخ دور سوزن شروع کن؛ چند گره تمرینی، بعد گلبرگ‌ها!</em></span>
+            </label>
+          </div>
+          <div class="finish-note" id="finish-note" hidden>آفرین! طرحت جون گرفت 🌷 حالا یه عکس از نتیجه بگیر و از اِلا برای مرحله بعدی کمک بخواه.</div>
+        </div>
+      </section>
+
+      <section class="closing-card section-wrap">
+        <span class="closing-flower" aria-hidden="true">✿</span>
+        <div><h2>یه نکته طلایی برای همین گل</h2><p>گره‌های فرانسویِ مرکز را خیلی سفت نکش؛ بگذار کمی برجسته و نرم بمانند تا گل حالت زنده‌تری بگیرد.</p></div>
+        <a class="button button-primary" href="#studio">برگردیم به الگو ↑</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>با حوصله دوخته شده، برای تو 💛</span>
+      <button class="text-button" id="print-button" type="button">چاپ یا ذخیره PDF</button>
+    </footer>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
